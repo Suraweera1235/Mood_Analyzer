@@ -1,1 +1,1 @@
-# Mood_Analyzer
+# Smart Retail Analytics with Shelf Monitoring
