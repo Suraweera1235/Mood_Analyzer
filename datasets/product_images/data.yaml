@@ -1,0 +1,24 @@
+train: train/images
+val: val/images
+
+nc: 17
+
+names: [
+  'puffed_food',
+  'dried_fruit',
+  'dried_food',
+  'instant_drink',
+  'instant_noodles',
+  'dessert',
+  'drink',
+  'alcohol',
+  'milk',
+  'canned_food',
+  'chocolate',
+  'gum',
+  'candy',
+  'seasoner',
+  'personal_hygiene',
+  'tissue',
+  'stationery'
+]
